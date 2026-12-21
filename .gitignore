@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.epub
+.checkpoint_*.json
+dist/
